@@ -1,5 +1,5 @@
 class Solution(object):
-    # kai
+    
     def twoSum(self, nums, target):
         l = len(nums)
         answer = []
@@ -14,11 +14,5 @@ class Solution(object):
                         
         return answer 
 
-nums = [2,7,11,15]
-target = 9
 
-                    
-twosum = Solution()
-answer = twosum.twoSum(nums, target)
-print(answer)
         
